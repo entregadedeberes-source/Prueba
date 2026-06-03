@@ -1,0 +1,3 @@
+**`Procfile`** (Sin extensión, le dice al servidor cómo arrancar la app). Debe contener exactamente:
+   ```text
+   web: gunicorn app:app
